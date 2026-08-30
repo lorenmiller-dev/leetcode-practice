@@ -1,12 +1,12 @@
 def remove_element(nums: list[int], val: int) -> int:
-    write_index = 0
+    slow_pointer = 0
 
-    for read_index in range(len(nums)):
-        if nums[read_index] != val:
-            nums[write_index] = nums[read_index]
-            write_index += 1
+    for fast_pointer in range(len(nums)):
+        if nums[fast_pointer] != val:
+            nums[slow_pointer] = nums[fast_pointer]
+            slow_pointer += 1
 
-    return write_index
+    return slow_pointer
 
 
 def main():
